@@ -1,0 +1,53 @@
+/* ------------------- App.css ------------------- */
+
+/* Root variables */
+:root {
+  /* Text colors */
+  --text-primary: #FFFFFF;
+  --text-secondary: #E3F2FD;
+  --text-accent: #4FC3F7;
+  --text-warm: #FFB74D;
+
+  /* Background colors & overlays */
+  --bg-glass: rgba(255, 255, 255, 0.15);
+  --bg-dark: rgba(0, 0, 0, 0.4);
+  --bg-overlay: linear-gradient(135deg, rgba(0,0,0,0.3), rgba(0,0,0,0.1));
+
+  /* Borders */
+  --border-light: rgba(255, 255, 255, 0.2);
+
+  /* Weather app specific colors */
+  --temp-color: #FFD54F;
+  --percent-color: #81C784;
+  --icon-color: #B3E5FC;
+}
+
+/* Main container */
+#main {
+  display: flex;
+  justify-content: center;
+  align-items: center;   /* vertically center */
+  height: 100vh;         /* full viewport height */
+  font-family: 'Arial', sans-serif;
+}
+
+/* Full-page background with overlay */
+.Background-image {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100vh;
+  background: 
+    linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)),
+    url("/background.jpg") center/cover no-repeat;
+  color: var(--text-primary);
+  text-align: center;
+  font-size: 1.5rem; /* base font size */
+}
+
+/* Paragraph text */
+p {
+  color: var(--text-secondary);
+}
